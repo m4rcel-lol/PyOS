@@ -1,0 +1,15 @@
+{
+    "first_time_setup": true,
+    "theme": "dark",
+    "colors": {
+        "primary": "cyan",
+        "secondary": "white",
+        "accent": "yellow",
+        "background": "black",
+        "error": "red",
+        "success": "green"
+    },
+    "desktop_layout": "standard",
+    "boot_animation_speed": 0.05,
+    "lockout_attempts": 3
+}
